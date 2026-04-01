@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vanilla Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Weather — Open-Meteo (Vanilla JS)</h1>
+      <div class="controls">
+        <div class="search-wrap">
+          <input id="search-input" placeholder="Enter city name (e.g. London)" autocomplete="off" />
+          <ul id="suggestions" class="suggestions hidden" role="listbox" aria-label="Search suggestions"></ul>
+        </div>
+        <button id="search-btn">Search</button>
+        <button id="geo-btn">Use my location</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="current" class="card hidden">
+        <h2>Current</h2>
+        <div id="current-content"></div>
+      </section>
+
+      <section id="daily" class="card hidden">
+        <h2>7-day Forecast</h2>
+        <div id="daily-list" class="daily-grid"></div>
+      </section>
+
+      <footer>
+        <small>Data from <a href="https://open-meteo.com/" target="_blank">Open-Meteo</a></small>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
